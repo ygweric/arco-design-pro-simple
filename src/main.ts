@@ -21,6 +21,8 @@ app.use(ArcoVueIcon);
 // 1
 console.log('app', app);
 console.log('app2', app);
+console.log('app2', app);
+console.log('app2', app);
 
 app.use(router);
 app.use(store);
