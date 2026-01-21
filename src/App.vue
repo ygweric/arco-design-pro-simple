@@ -4,6 +4,7 @@
     <global-setting />
   </a-config-provider>
   <!--  -->
+  <!--  -->
 </template>
 
 <script lang="ts" setup>
@@ -12,7 +13,7 @@
   import zhCN from '@arco-design/web-vue/es/locale/lang/zh-cn';
   import GlobalSetting from '@/components/global-setting/index.vue';
   import useLocale from '@/hooks/locale';
-
+  //
   const { currentLocale } = useLocale();
   const locale = computed(() => {
     switch (currentLocale.value) {

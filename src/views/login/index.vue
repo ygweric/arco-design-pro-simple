@@ -26,7 +26,7 @@
 </script>
 
 <style lang="less" scoped>
-  // test
+  // test2
   .container {
     display: flex;
     height: 100vh;
