@@ -3,6 +3,7 @@
     <router-view />
     <global-setting />
   </a-config-provider>
+  <!--  -->
 </template>
 
 <script lang="ts" setup>

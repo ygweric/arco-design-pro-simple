@@ -3,8 +3,8 @@ module.exports = {
     'stylelint-config-standard',
     'stylelint-config-rational-order',
     'stylelint-config-prettier',
-    'stylelint-config-recommended-vue',
   ],
+  customSyntax: 'postcss-html',
   defaultSeverity: 'warning',
   plugins: ['stylelint-order'],
   rules: {
